@@ -1,2 +1,43 @@
-# Gojekqweeen
-Gojek 
+# .gitignore
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Environment Variables (CRITICAL: Never push secrets)
+.env
+.env.local
+.env.production
+.env.test
+ecosystem.config.js (unless you strip secrets)
+
+# Expo / React Native Build Artifacts
+.expo/
+.expo-shared/
+dist/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+
+# Database & Server
+*.sqlite
+logs/
+backups/
+dump/
